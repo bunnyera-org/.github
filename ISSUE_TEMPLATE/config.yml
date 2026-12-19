@@ -1,0 +1,11 @@
+blank_issues_enabled: false
+contact_links:
+  - name: 安全问题报告 / Security Vulnerability
+    url: https://github.com/bunnyera-org/.github/blob/main/SECURITY.md
+    about: 请勿公开提交安全漏洞，按安全政策私下报告。
+  - name: 官网 / Website
+    url: https://bunnyera.com
+    about: 产品与服务相关信息请访问官方网站。
+  - name: 一般咨询 / General Inquiry
+    url: mailto:admin@bunnyera.com
+    about: 合作、授权与一般问题请通过邮件联系。
