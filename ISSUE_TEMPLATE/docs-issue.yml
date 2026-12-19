@@ -1,0 +1,31 @@
+name: 文档或链接问题
+description: 报告公开仓库中的文档错误、失效链接或展示异常
+title: "[Docs] "
+labels: ["documentation"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        感谢反馈。安全漏洞请勿使用本模板，请按 [SECURITY.md](https://github.com/bunnyera-org/.github/blob/main/SECURITY.md) 私下报告。
+  - type: input
+    id: where
+    attributes:
+      label: 所在位置
+      description: 仓库名与文件路径或页面 URL
+      placeholder: bunnyera-org/bunnyera-ai README.md / https://bunnyera.com/privacy
+    validations:
+      required: true
+  - type: textarea
+    id: problem
+    attributes:
+      label: 问题描述
+      description: 具体哪里不对，期望是什么
+    validations:
+      required: true
+  - type: textarea
+    id: extra
+    attributes:
+      label: 补充信息
+      description: 截图、复现环境等（可选）
+    validations:
+      required: false
